@@ -1,0 +1,12 @@
+[default]
+extend-ignore-re = [
+    "(?Rm)^.*(#|//|<!--)\\s*spellchecker:disable-line\\s*(-->)?$",
+    "(?s)(#|//|<!--)\\s*spellchecker:off\\s*(-->)?.*?(#|//|<!--)\\s*spellchecker:on\\s*(-->)?",
+]
+locale = "en"
+
+[files]
+extend-exclude = [
+    "go.mod",
+    "go.sum",
+]
