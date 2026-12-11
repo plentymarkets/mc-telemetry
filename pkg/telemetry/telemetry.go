@@ -348,7 +348,7 @@ func (tc *TransactionContainer) Done() {
 	}
 }
 
-// Info logs informations in the registered driver transactions
+// Info logs information in the registered driver transactions
 // If segmentID is empty, the info will be logged directly on the transaction
 func (tc *TransactionContainer) Info(segmentID string, msg *string) {
 	for driverName, transaction := range tc.transactions {
