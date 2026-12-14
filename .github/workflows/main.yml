@@ -2,7 +2,7 @@ name: "Go Actions"
 on: [push]
 jobs:
   run:
-    runs-on: self-hosted
+    runs-on: eks-small
     name: Main
     steps:
       - name: Checkout
