@@ -2,13 +2,13 @@ name: "Go Actions"
 on: [push]
 jobs:
   run:
-    runs-on: eks-small
+    runs-on: ubuntu-latest
     name: Main
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v6
       - name: Checkout GitHub Action Repo
-        uses: actions/checkout@v2
+        uses: actions/checkout@v6
         with:
           repository: plentymarkets/actions-go
           ref: main
