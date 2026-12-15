@@ -16,7 +16,7 @@ const ErrorBytesSize = 1024
 // DebugByteSize is used for the default Info and Debug size
 const DebugByteSize = 32768
 
-// Default format for telemetry driver errors
+// TelemetryDriverError is the default format for telemetry driver errors
 const TelemetryDriverError = "Telemetry error in driver: "
 
 // ErrorProcessID ...
